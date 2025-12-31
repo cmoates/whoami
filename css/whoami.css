@@ -1,0 +1,55 @@
+A         {color: #000066;
+           text-decoration: none;
+           font-family: verdana, geneva, helvetica, sans-serif;}
+          .ul {text-decoration: underline;}
+A:HREF    {border: none;}
+A:LINK    {color: #000066;}
+A:ACTIVE  {color: #D00030;}
+A:VISITED {color: #000066;}
+A:HOVER   {color: #D00030;
+           text-decoration: underline;}
+
+BODY      {background-color: #fafafa;
+           color: black;
+           margin: 0px;
+           font-family: verdana, geneva, helvetica, sans-serif;}
+
+PRE       {font-family: verdana, geneva, helvetica, sans-serif;}
+
+H1        {font-family: verdana, geneva, helvetica, sans-serif;}
+H2        {font-family: verdana, geneva, helvetica, sans-serif;}
+H3        {font-family: verdana, geneva, helvetica, sans-serif;}
+H4        {font-family: verdana, geneva, helvetica, sans-serif;}
+H5        {font-family: verdana, geneva, helvetica, sans-serif;
+           font-size: 12px; font-weight: bold;}
+H6        {font-family: verdana, geneva, helvetica, sans-serif;
+           font-size: 10px; font-weight: normal;}
+          .r {font-family: verdana, geneva, helvetica, sans-serif;
+              font-size: 10px;
+              font-weight: normal;
+              text-align: right;}
+
+TABLE     {border: none;
+           font-family: verdana, geneva, helvetica, sans-serif;
+           font-size: 12px;}
+          .bdr {border: 1px solid #e0e0e0;}
+TD        {/*background-color: #fafafa; color: black;*/
+           border: none;
+           font-family: verdana, geneva, helvetica, sans-serif;
+           font-size: 12px;}
+          .bc {background-color: #FF9A00;
+               vertical-align: middle;
+               font-weight: bold;}
+          .evnrow {background-color: #F7F3F7;}
+          .oddrow {background-color: #DEDFDE;}
+          .rev {background-color: black; color: #fafafa;}
+          .big {font-size: 14px;}
+          .bdr {border: 1px solid #e0e0e0;}
+TH        {background-color: #BDCFEF;
+           color: black;
+           border: none;
+           font-family: verdana, geneva, helvetica, sans-serif;
+           font-size: 12px;}
+           .big {font-size: 14px;}
+           .left {text-align: left;}
+           .right {text-align: right;}

@@ -1,0 +1,2 @@
+#!/bin/bash
+nmap -n --host_timeout 1501 -sP $1 | grep 'appears to be up.' | sed -e 's/Host \(.*\) appears to be up./\1/g'

@@ -1,0 +1,4 @@
+#This is for whoami2
+19      *       *       *       *       /usr/local/bin/php -q /web/htdocs/tools/whoami2/cron/uptime.php
+10      2       *       *       *       /usr/local/bin/php -q /web/htdocs/tools/whoami2/util/updatedns.php
+
